@@ -1,5 +1,5 @@
-Heroku Deploy Instructions:
+Github Pages Instructions:
 
 
 
-AWS Deploy Instructions:
+Amazon S3 Instructions:
